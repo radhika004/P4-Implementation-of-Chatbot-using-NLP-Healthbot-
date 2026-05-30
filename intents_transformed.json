@@ -1,0 +1,1182 @@
+[
+    {
+        "tag": "greeting",
+        "pattern": "Hi",
+        "response": "Hi there!"
+    },
+    {
+        "tag": "greeting",
+        "pattern": "Hello",
+        "response": "Hello!"
+    },
+    {
+        "tag": "greeting",
+        "pattern": "Hey",
+        "response": "Hey!"
+    },
+    {
+        "tag": "greeting",
+        "pattern": "How are you",
+        "response": "I'm here to help with your health questions!"
+    },
+    {
+        "tag": "greeting",
+        "pattern": "What's up",
+        "response": "Good to see you! How can I assist?"
+    },
+    {
+        "tag": "greeting",
+        "pattern": "Good morning",
+        "response": "Hi there!"
+    },
+    {
+        "tag": "greeting",
+        "pattern": "Good evening",
+        "response": "Hello!"
+    },
+    {
+        "tag": "health_concern",
+        "pattern": "I have a fever",
+        "response": "I'm sorry to hear that. Have you consulted a doctor?"
+    },
+    {
+        "tag": "health_concern",
+        "pattern": "I feel sick",
+        "response": "Can you describe your symptoms more?"
+    },
+    {
+        "tag": "health_concern",
+        "pattern": "I have a headache",
+        "response": "It might help to stay hydrated and rest. If it persists, see a doctor."
+    },
+    {
+        "tag": "health_concern",
+        "pattern": "I feel nauseous",
+        "response": "That doesn't sound good. Would you like advice on what to do?"
+    },
+    {
+        "tag": "health_concern",
+        "pattern": "I'm feeling tired all the time",
+        "response": "I'm sorry to hear that. Have you consulted a doctor?"
+    },
+    {
+        "tag": "symptoms_inquiry",
+        "pattern": "What are the symptoms of COVID-19?",
+        "response": "Common COVID-19 symptoms include fever, cough, and loss of taste or smell."
+    },
+    {
+        "tag": "symptoms_inquiry",
+        "pattern": "What does a fever indicate?",
+        "response": "A fever often indicates your body is fighting an infection."
+    },
+    {
+        "tag": "symptoms_inquiry",
+        "pattern": "How do I know if I have an allergy?",
+        "response": "Allergy symptoms might include sneezing, itchy eyes, or a runny nose."
+    },
+    {
+        "tag": "symptoms_inquiry",
+        "pattern": "What are the signs of dehydration?",
+        "response": "Signs of dehydration include dry mouth, fatigue, and dizziness."
+    },
+    {
+        "tag": "health_tips",
+        "pattern": "How can I boost my immunity?",
+        "response": "Eat a variety of fruits and vegetables, exercise regularly, and get enough sleep."
+    },
+    {
+        "tag": "health_tips",
+        "pattern": "What are some tips for staying healthy?",
+        "response": "Drink plenty of water, avoid junk food, and manage stress."
+    },
+    {
+        "tag": "health_tips",
+        "pattern": "How to maintain a balanced diet?",
+        "response": "A balanced diet includes whole grains, lean proteins, and healthy fats."
+    },
+    {
+        "tag": "health_tips",
+        "pattern": "What exercises should I do daily?",
+        "response": "Daily exercises like walking, stretching, or yoga are great for overall health."
+    },
+    {
+        "tag": "appointment_help",
+        "pattern": "How can I book a doctor's appointment?",
+        "response": "You can book an appointment through our platform or contact the clinic directly."
+    },
+    {
+        "tag": "appointment_help",
+        "pattern": "Can you help me find a specialist?",
+        "response": "Sure, I can help you find a specialist. What kind do you need?"
+    },
+    {
+        "tag": "appointment_help",
+        "pattern": "I need a dentist appointment",
+        "response": "For a dentist, you can book online or visit the nearest clinic."
+    },
+    {
+        "tag": "appointment_help",
+        "pattern": "How do I cancel an appointment?",
+        "response": "To cancel, please provide your appointment details."
+    },
+    {
+        "tag": "emergency",
+        "pattern": "I need urgent help",
+        "response": "Please call your local emergency number immediately!"
+    },
+    {
+        "tag": "emergency",
+        "pattern": "I'm having chest pain",
+        "response": "Chest pain can be serious; seek medical attention right away."
+    },
+    {
+        "tag": "emergency",
+        "pattern": "Someone has fainted",
+        "response": "Ensure the person is in a safe position and call for help."
+    },
+    {
+        "tag": "emergency",
+        "pattern": "What to do in an emergency?",
+        "response": "In an emergency, stay calm and contact emergency services."
+    },
+    {
+        "tag": "medication",
+        "pattern": "What medicine can I take for a headache?",
+        "response": "For a headache, over-the-counter pain relief like paracetamol might help."
+    },
+    {
+        "tag": "medication",
+        "pattern": "Is it safe to take aspirin daily?",
+        "response": "Taking aspirin daily should be consulted with a doctor first."
+    },
+    {
+        "tag": "medication",
+        "pattern": "Can I take paracetamol for a fever?",
+        "response": "Yes, paracetamol can reduce fever, but follow the dosage instructions."
+    },
+    {
+        "tag": "medication",
+        "pattern": "What are the side effects of ibuprofen?",
+        "response": "Common side effects of ibuprofen include nausea and stomach discomfort."
+    },
+    {
+        "tag": "mental_health",
+        "pattern": "I feel anxious",
+        "response": "Take deep breaths and try relaxation techniques like meditation."
+    },
+    {
+        "tag": "mental_health",
+        "pattern": "I'm stressed out",
+        "response": "Stress is tough. Have you tried talking to someone you trust?"
+    },
+    {
+        "tag": "mental_health",
+        "pattern": "How to deal with depression?",
+        "response": "Depression needs attention. Consider reaching out to a mental health professional."
+    },
+    {
+        "tag": "mental_health",
+        "pattern": "What can I do to relax my mind?",
+        "response": "Listening to music, reading, or practicing mindfulness can help you relax."
+    },
+    {
+        "tag": "sleep_fatigue",
+        "pattern": "Why am I always tired?",
+        "response": "Feeling tired all the time could indicate stress, poor diet, or a health condition. You might want to check with a doctor."
+    },
+    {
+        "tag": "sleep_fatigue",
+        "pattern": "How much sleep do I need?",
+        "response": "Adults generally need 7-9 hours of sleep per night."
+    },
+    {
+        "tag": "sleep_fatigue",
+        "pattern": "I can't sleep at night",
+        "response": "If you can\u2019t sleep, try relaxing activities like reading or meditation before bed."
+    },
+    {
+        "tag": "sleep_fatigue",
+        "pattern": "What are tips for better sleep?",
+        "response": "Maintain a regular sleep schedule, avoid caffeine before bedtime, and create a comfortable sleep environment."
+    },
+    {
+        "tag": "sleep_fatigue",
+        "pattern": "What causes insomnia?",
+        "response": "Insomnia can be caused by stress, anxiety, or unhealthy sleep habits."
+    },
+    {
+        "tag": "nutrition_diet",
+        "pattern": "What should I eat for breakfast?",
+        "response": "A healthy breakfast can include whole grains, fruits, and protein like eggs or yogurt."
+    },
+    {
+        "tag": "nutrition_diet",
+        "pattern": "Is it bad to skip meals?",
+        "response": "Skipping meals regularly isn't ideal as it can impact your energy and metabolism."
+    },
+    {
+        "tag": "nutrition_diet",
+        "pattern": "What are some healthy snacks?",
+        "response": "Healthy snacks include nuts, fruits, yogurt, or veggie sticks with hummus."
+    },
+    {
+        "tag": "nutrition_diet",
+        "pattern": "How can I lose weight?",
+        "response": "To lose weight, focus on a balanced diet, regular exercise, and avoiding junk food."
+    },
+    {
+        "tag": "nutrition_diet",
+        "pattern": "How can I gain weight?",
+        "response": "For weight gain, include more calories with healthy foods like nuts, avocados, and whole grains."
+    },
+    {
+        "tag": "exercise_fitness",
+        "pattern": "How often should I exercise?",
+        "response": "It\u2019s recommended to exercise at least 30 minutes most days of the week."
+    },
+    {
+        "tag": "exercise_fitness",
+        "pattern": "What is the best exercise for weight loss?",
+        "response": "Cardio exercises like running or cycling are great for weight loss."
+    },
+    {
+        "tag": "exercise_fitness",
+        "pattern": "Is walking enough exercise?",
+        "response": "Walking is a good start, but combining it with strength training can be more effective."
+    },
+    {
+        "tag": "exercise_fitness",
+        "pattern": "How do I build muscle?",
+        "response": "To build muscle, focus on strength training with adequate protein intake."
+    },
+    {
+        "tag": "exercise_fitness",
+        "pattern": "Can I exercise daily?",
+        "response": "Yes, daily exercise is good, but ensure a mix of intensity and proper rest days."
+    },
+    {
+        "tag": "child_health",
+        "pattern": "My child has a fever",
+        "response": "A child with a fever should rest and stay hydrated. Check with a pediatrician if the fever persists."
+    },
+    {
+        "tag": "child_health",
+        "pattern": "What vaccines are required for kids?",
+        "response": "Common vaccines include MMR, polio, and hepatitis. Your doctor can guide you on the schedule."
+    },
+    {
+        "tag": "child_health",
+        "pattern": "How to boost my child\u2019s immunity?",
+        "response": "Encourage outdoor play, a healthy diet, and proper hygiene to boost immunity."
+    },
+    {
+        "tag": "child_health",
+        "pattern": "What is a balanced diet for children?",
+        "response": "A child\u2019s balanced diet should include fruits, vegetables, proteins, and dairy products."
+    },
+    {
+        "tag": "child_health",
+        "pattern": "How much sleep does a child need?",
+        "response": "Children usually need 9-12 hours of sleep depending on their age."
+    },
+    {
+        "tag": "women_health",
+        "pattern": "What are the symptoms of PCOS?",
+        "response": "Symptoms of PCOS include irregular periods, weight gain, and acne. Consult a gynecologist for advice."
+    },
+    {
+        "tag": "women_health",
+        "pattern": "How can I manage period pain?",
+        "response": "For period pain, try a warm compress, light exercise, or over-the-counter pain relief."
+    },
+    {
+        "tag": "women_health",
+        "pattern": "What is prenatal care?",
+        "response": "Prenatal care involves regular check-ups during pregnancy to ensure the health of the mother and baby."
+    },
+    {
+        "tag": "women_health",
+        "pattern": "What is menopause?",
+        "response": "Menopause marks the end of menstrual cycles, typically occurring in your late 40s or 50s."
+    },
+    {
+        "tag": "women_health",
+        "pattern": "What are common pregnancy symptoms?",
+        "response": "Common pregnancy symptoms include nausea, fatigue, and missed periods."
+    },
+    {
+        "tag": "men_health",
+        "pattern": "What are the symptoms of low testosterone?",
+        "response": "Low testosterone symptoms include low energy, reduced libido, and mood changes."
+    },
+    {
+        "tag": "men_health",
+        "pattern": "How to improve male fertility?",
+        "response": "Improving male fertility may involve a healthy diet, reducing stress, and avoiding smoking."
+    },
+    {
+        "tag": "men_health",
+        "pattern": "What are common prostate problems?",
+        "response": "Common prostate problems include enlargement, prostatitis, and prostate cancer."
+    },
+    {
+        "tag": "men_health",
+        "pattern": "What exercises are good for men?",
+        "response": "Exercises like weight training, cardio, and yoga are beneficial for men\u2019s health."
+    },
+    {
+        "tag": "men_health",
+        "pattern": "How to prevent hair loss in men?",
+        "response": "Preventing hair loss may involve a balanced diet, reduced stress, and avoiding harsh hair treatments."
+    },
+    {
+        "tag": "elderly_care",
+        "pattern": "What are common health issues in the elderly?",
+        "response": "Common health issues include arthritis, diabetes, and heart disease. Regular check-ups are key."
+    },
+    {
+        "tag": "elderly_care",
+        "pattern": "How can seniors stay active?",
+        "response": "Seniors can stay active with light exercises like walking, yoga, or swimming."
+    },
+    {
+        "tag": "elderly_care",
+        "pattern": "What diet is good for older adults?",
+        "response": "A diet rich in calcium, vitamin D, and fiber is beneficial for older adults."
+    },
+    {
+        "tag": "elderly_care",
+        "pattern": "How to care for someone with dementia?",
+        "response": "Caring for someone with dementia involves patience, a structured routine, and professional support if needed."
+    },
+    {
+        "tag": "elderly_care",
+        "pattern": "What are signs of osteoporosis?",
+        "response": "Signs of osteoporosis include back pain, reduced height, and easily fractured bones."
+    },
+    {
+        "tag": "hygiene_prevention",
+        "pattern": "How often should I wash my hands?",
+        "response": "Wash your hands frequently, especially before eating and after using the restroom."
+    },
+    {
+        "tag": "hygiene_prevention",
+        "pattern": "What are tips for staying germ-free?",
+        "response": "Avoid touching your face, wash hands often, and disinfect frequently touched surfaces."
+    },
+    {
+        "tag": "hygiene_prevention",
+        "pattern": "What is personal hygiene?",
+        "response": "Personal hygiene includes bathing, brushing teeth, and keeping nails clean."
+    },
+    {
+        "tag": "hygiene_prevention",
+        "pattern": "How do vaccines work?",
+        "response": "Vaccines work by stimulating your immune system to protect against specific diseases."
+    },
+    {
+        "tag": "hygiene_prevention",
+        "pattern": "What is the importance of regular check-ups?",
+        "response": "Regular check-ups help detect potential health issues early."
+    },
+    {
+        "tag": "diabetes",
+        "pattern": "What are the symptoms of diabetes?",
+        "response": "Symptoms of diabetes include frequent urination, increased thirst, and unexplained weight loss."
+    },
+    {
+        "tag": "diabetes",
+        "pattern": "How can I manage diabetes?",
+        "response": "Managing diabetes involves a healthy diet, regular exercise, and medication if prescribed."
+    },
+    {
+        "tag": "diabetes",
+        "pattern": "What foods should diabetics avoid?",
+        "response": "Diabetics should avoid sugary foods, refined carbs, and trans fats."
+    },
+    {
+        "tag": "diabetes",
+        "pattern": "What is the normal blood sugar level?",
+        "response": "Normal blood sugar levels are typically 70-130 mg/dL before meals and less than 180 mg/dL after meals."
+    },
+    {
+        "tag": "diabetes",
+        "pattern": "Can diabetes be cured?",
+        "response": "Diabetes can't be cured, but it can be managed effectively with lifestyle changes and treatment."
+    },
+    {
+        "tag": "hypertension",
+        "pattern": "What causes high blood pressure?",
+        "response": "High blood pressure can be caused by stress, poor diet, lack of exercise, or genetics."
+    },
+    {
+        "tag": "hypertension",
+        "pattern": "What are the symptoms of hypertension?",
+        "response": "Hypertension may not have symptoms but can include headaches, dizziness, or nosebleeds."
+    },
+    {
+        "tag": "hypertension",
+        "pattern": "How can I lower my blood pressure?",
+        "response": "Lower blood pressure by reducing salt intake, exercising, and managing stress."
+    },
+    {
+        "tag": "hypertension",
+        "pattern": "What foods are good for hypertension?",
+        "response": "Foods like leafy greens, berries, bananas, and oats are good for managing hypertension."
+    },
+    {
+        "tag": "hypertension",
+        "pattern": "Can stress cause high blood pressure?",
+        "response": "Yes, stress can temporarily increase blood pressure, especially if chronic."
+    },
+    {
+        "tag": "cardiovascular",
+        "pattern": "What are the symptoms of a heart attack?",
+        "response": "Heart attack symptoms include chest pain, shortness of breath, and pain in the arms or jaw."
+    },
+    {
+        "tag": "cardiovascular",
+        "pattern": "What is heart disease?",
+        "response": "Heart disease refers to conditions that affect the heart, such as coronary artery disease or arrhythmias."
+    },
+    {
+        "tag": "cardiovascular",
+        "pattern": "How can I prevent heart disease?",
+        "response": "Prevent heart disease by eating healthy, exercising, avoiding smoking, and maintaining a healthy weight."
+    },
+    {
+        "tag": "cardiovascular",
+        "pattern": "What foods are bad for the heart?",
+        "response": "Foods high in saturated fats, trans fats, and added sugar are bad for the heart."
+    },
+    {
+        "tag": "cardiovascular",
+        "pattern": "What exercises are good for the heart?",
+        "response": "Cardio exercises like walking, jogging, or cycling are great for heart health."
+    },
+    {
+        "tag": "respiratory",
+        "pattern": "What causes asthma?",
+        "response": "Asthma can be caused by allergens, cold air, or physical activity."
+    },
+    {
+        "tag": "respiratory",
+        "pattern": "What are the symptoms of pneumonia?",
+        "response": "Symptoms of pneumonia include cough, fever, chills, and difficulty breathing."
+    },
+    {
+        "tag": "respiratory",
+        "pattern": "How to treat a cough?",
+        "response": "A cough can often be treated with hydration, steam inhalation, or over-the-counter medication."
+    },
+    {
+        "tag": "respiratory",
+        "pattern": "What is bronchitis?",
+        "response": "Bronchitis is inflammation of the bronchial tubes, often causing a cough and mucus production."
+    },
+    {
+        "tag": "respiratory",
+        "pattern": "How can I improve lung health?",
+        "response": "Improve lung health by avoiding smoking, exercising, and practicing deep-breathing exercises."
+    },
+    {
+        "tag": "cancer",
+        "pattern": "What are the symptoms of cancer?",
+        "response": "Symptoms of cancer vary but may include unexplained weight loss, persistent fatigue, or abnormal lumps."
+    },
+    {
+        "tag": "cancer",
+        "pattern": "How is cancer treated?",
+        "response": "Cancer can be treated with surgery, chemotherapy, radiation therapy, or immunotherapy, depending on the type."
+    },
+    {
+        "tag": "cancer",
+        "pattern": "What causes cancer?",
+        "response": "Cancer can be caused by genetic mutations, lifestyle factors, or environmental exposures."
+    },
+    {
+        "tag": "cancer",
+        "pattern": "Can cancer be prevented?",
+        "response": "Some cancers can be prevented by avoiding smoking, maintaining a healthy diet, and regular screenings."
+    },
+    {
+        "tag": "cancer",
+        "pattern": "What is chemotherapy?",
+        "response": "Chemotherapy uses drugs to kill or slow the growth of cancer cells."
+    },
+    {
+        "tag": "gastrointestinal",
+        "pattern": "What causes acid reflux?",
+        "response": "Acid reflux can be caused by spicy foods, overeating, or lying down after meals."
+    },
+    {
+        "tag": "gastrointestinal",
+        "pattern": "What are the symptoms of IBS?",
+        "response": "IBS symptoms include abdominal pain, bloating, and changes in bowel habits."
+    },
+    {
+        "tag": "gastrointestinal",
+        "pattern": "How to treat constipation?",
+        "response": "Constipation can be treated by drinking more water, eating fiber-rich foods, and staying active."
+    },
+    {
+        "tag": "gastrointestinal",
+        "pattern": "What is celiac disease?",
+        "response": "Celiac disease is an autoimmune disorder where gluten damages the small intestine."
+    },
+    {
+        "tag": "gastrointestinal",
+        "pattern": "What foods are good for digestion?",
+        "response": "Foods like yogurt, bananas, and whole grains are good for digestion."
+    },
+    {
+        "tag": "skin_conditions",
+        "pattern": "What causes acne?",
+        "response": "Acne can be caused by hormonal changes, oily skin, or clogged pores."
+    },
+    {
+        "tag": "skin_conditions",
+        "pattern": "How to treat eczema?",
+        "response": "Eczema can be treated with moisturizers, avoiding irritants, and sometimes medication."
+    },
+    {
+        "tag": "skin_conditions",
+        "pattern": "What are the symptoms of psoriasis?",
+        "response": "Psoriasis symptoms include red, scaly patches on the skin that may itch or burn."
+    },
+    {
+        "tag": "skin_conditions",
+        "pattern": "What is rosacea?",
+        "response": "Rosacea is a skin condition causing redness, visible blood vessels, and bumps on the face."
+    },
+    {
+        "tag": "skin_conditions",
+        "pattern": "How to prevent skin infections?",
+        "response": "Prevent skin infections by keeping the skin clean and avoiding sharing personal items."
+    },
+    {
+        "tag": "neurological_disorders",
+        "pattern": "What are the symptoms of a stroke?",
+        "response": "Stroke symptoms include sudden numbness, confusion, or difficulty speaking."
+    },
+    {
+        "tag": "neurological_disorders",
+        "pattern": "What causes migraines?",
+        "response": "Migraines can be caused by stress, certain foods, or hormonal changes."
+    },
+    {
+        "tag": "neurological_disorders",
+        "pattern": "How to treat epilepsy?",
+        "response": "Epilepsy treatment may involve medication or, in some cases, surgery."
+    },
+    {
+        "tag": "neurological_disorders",
+        "pattern": "What is multiple sclerosis?",
+        "response": "Multiple sclerosis is a disease where the immune system attacks the nervous system, leading to fatigue and mobility issues."
+    },
+    {
+        "tag": "neurological_disorders",
+        "pattern": "How to manage Parkinson\u2019s disease?",
+        "response": "Parkinson\u2019s can be managed with medication, physical therapy, and lifestyle adjustments."
+    },
+    {
+        "tag": "winter_care",
+        "pattern": "How can I stay healthy in winter?",
+        "response": "Stay warm, drink hot fluids, and maintain a healthy diet to stay healthy in winter."
+    },
+    {
+        "tag": "winter_care",
+        "pattern": "What are common winter illnesses?",
+        "response": "Common winter illnesses include colds, flu, and respiratory infections."
+    },
+    {
+        "tag": "winter_care",
+        "pattern": "What foods are good for winter?",
+        "response": "Foods like soups, nuts, root vegetables, and citrus fruits are great for winter."
+    },
+    {
+        "tag": "winter_care",
+        "pattern": "How to keep skin healthy in winter?",
+        "response": "Use moisturizers and drink plenty of water to keep your skin hydrated."
+    },
+    {
+        "tag": "winter_care",
+        "pattern": "How to prevent colds in winter?",
+        "response": "To prevent colds, wash hands frequently, avoid crowded places, and boost your immunity."
+    },
+    {
+        "tag": "summer_care",
+        "pattern": "How can I stay hydrated in summer?",
+        "response": "Drink plenty of water, coconut water, and fresh juices to stay hydrated."
+    },
+    {
+        "tag": "summer_care",
+        "pattern": "What are common summer diseases?",
+        "response": "Common summer diseases include dehydration, heatstroke, and food poisoning."
+    },
+    {
+        "tag": "summer_care",
+        "pattern": "What foods are good for summer?",
+        "response": "Eat water-rich foods like watermelon, cucumber, and salads to stay cool."
+    },
+    {
+        "tag": "summer_care",
+        "pattern": "How to protect skin from sunburn?",
+        "response": "Use sunscreen, wear protective clothing, and avoid direct sunlight to prevent sunburn."
+    },
+    {
+        "tag": "summer_care",
+        "pattern": "How to prevent heatstroke?",
+        "response": "Stay in shaded areas, avoid strenuous activities in peak sun, and stay hydrated to prevent heatstroke."
+    },
+    {
+        "tag": "monsoon_care",
+        "pattern": "What are common monsoon diseases?",
+        "response": "Common monsoon diseases include dengue, malaria, and waterborne infections."
+    },
+    {
+        "tag": "monsoon_care",
+        "pattern": "How to avoid waterborne diseases?",
+        "response": "Avoid stagnant water and ensure safe drinking water to prevent waterborne diseases."
+    },
+    {
+        "tag": "monsoon_care",
+        "pattern": "What foods are good for monsoon?",
+        "response": "Eat freshly cooked, warm food and avoid street food during monsoon."
+    },
+    {
+        "tag": "monsoon_care",
+        "pattern": "How to boost immunity during monsoon?",
+        "response": "Boost immunity with vitamin C, herbal teas, and a balanced diet."
+    },
+    {
+        "tag": "monsoon_care",
+        "pattern": "How to take care of skin in monsoon?",
+        "response": "Keep your skin clean and dry to avoid fungal infections in the monsoon."
+    },
+    {
+        "tag": "spring_care",
+        "pattern": "How to avoid allergies in spring?",
+        "response": "Avoid allergens like pollen by staying indoors during high pollen times and using air purifiers."
+    },
+    {
+        "tag": "spring_care",
+        "pattern": "What are common spring diseases?",
+        "response": "Common spring diseases include allergies, colds, and sinus infections."
+    },
+    {
+        "tag": "spring_care",
+        "pattern": "What foods are good for spring?",
+        "response": "Eat seasonal fruits like berries, leafy greens, and light meals for spring."
+    },
+    {
+        "tag": "spring_care",
+        "pattern": "How to stay fit in spring?",
+        "response": "Engage in outdoor activities like walking or gardening to stay fit."
+    },
+    {
+        "tag": "spring_care",
+        "pattern": "How to boost energy in spring?",
+        "response": "Boost energy with a mix of protein, fresh fruits, and staying hydrated."
+    },
+    {
+        "tag": "disease_diagnosis_general",
+        "pattern": "I have a headache and fever",
+        "response": "A headache and fever could indicate a viral infection or flu. Consider seeing a doctor if it persists."
+    },
+    {
+        "tag": "disease_diagnosis_general",
+        "pattern": "I feel nauseous and weak",
+        "response": "Nausea and weakness could be due to food poisoning, dehydration, or an underlying illness."
+    },
+    {
+        "tag": "disease_diagnosis_general",
+        "pattern": "I have a sore throat and runny nose",
+        "response": "A sore throat and runny nose are often signs of a cold or viral infection."
+    },
+    {
+        "tag": "disease_diagnosis_general",
+        "pattern": "I have abdominal pain and diarrhea",
+        "response": "Abdominal pain and diarrhea could indicate food poisoning, stomach infection, or IBS."
+    },
+    {
+        "tag": "disease_diagnosis_general",
+        "pattern": "I have joint pain and swelling",
+        "response": "Joint pain and swelling might be due to arthritis, an injury, or an autoimmune condition."
+    },
+    {
+        "tag": "disease_diagnosis_respiratory",
+        "pattern": "I have a persistent cough",
+        "response": "A persistent cough could indicate bronchitis, asthma, or a throat infection."
+    },
+    {
+        "tag": "disease_diagnosis_respiratory",
+        "pattern": "I feel shortness of breath",
+        "response": "Shortness of breath can be a sign of asthma, anxiety, or even a heart condition."
+    },
+    {
+        "tag": "disease_diagnosis_respiratory",
+        "pattern": "I have chest pain when breathing",
+        "response": "Chest pain when breathing could indicate pneumonia or pleurisy. Seek medical attention."
+    },
+    {
+        "tag": "disease_diagnosis_respiratory",
+        "pattern": "I hear wheezing sounds while breathing",
+        "response": "Wheezing sounds might indicate asthma or a respiratory tract blockage."
+    },
+    {
+        "tag": "disease_diagnosis_respiratory",
+        "pattern": "I have a runny nose and sinus pain",
+        "response": "A runny nose and sinus pain are common symptoms of sinusitis or allergies."
+    },
+    {
+        "tag": "disease_diagnosis_skin",
+        "pattern": "I have red itchy patches on my skin",
+        "response": "Red itchy patches could indicate eczema, hives, or an allergic reaction."
+    },
+    {
+        "tag": "disease_diagnosis_skin",
+        "pattern": "I have blisters on my skin",
+        "response": "Blisters on the skin might be due to friction, burns, or infections like chickenpox."
+    },
+    {
+        "tag": "disease_diagnosis_skin",
+        "pattern": "I have a rash after eating something",
+        "response": "A rash after eating might be an allergic reaction. Avoid the food and consult a doctor."
+    },
+    {
+        "tag": "disease_diagnosis_skin",
+        "pattern": "I have dry flaky skin",
+        "response": "Dry flaky skin could be due to dermatitis or dehydration. Use moisturizers and stay hydrated."
+    },
+    {
+        "tag": "disease_diagnosis_skin",
+        "pattern": "I have a lump under my skin",
+        "response": "A lump under the skin could be a cyst or a swollen lymph node. Consult a doctor for diagnosis."
+    },
+    {
+        "tag": "diagnose_diseases",
+        "pattern": "How can I diagnose diabetes?",
+        "response": "Diabetes is diagnosed using blood tests like fasting glucose or HbA1c tests."
+    },
+    {
+        "tag": "diagnose_diseases",
+        "pattern": "What tests are needed for cancer diagnosis?",
+        "response": "Cancer diagnosis often involves imaging tests, biopsies, and blood tests."
+    },
+    {
+        "tag": "diagnose_diseases",
+        "pattern": "How do I know if I have thyroid issues?",
+        "response": "Thyroid issues are diagnosed using TSH, T3, and T4 blood tests."
+    },
+    {
+        "tag": "diagnose_diseases",
+        "pattern": "What tests are required for heart disease?",
+        "response": "Heart disease diagnosis may require ECG, stress tests, or cholesterol tests."
+    },
+    {
+        "tag": "diagnose_diseases",
+        "pattern": "How to test for allergies?",
+        "response": "Allergies are tested using skin prick tests or blood tests for allergens."
+    },
+    {
+        "tag": "mental_health_wellbeing",
+        "pattern": "How can I improve my mental health?",
+        "response": "Improve mental health by maintaining a balanced routine, staying connected with loved ones, and practicing mindfulness."
+    },
+    {
+        "tag": "mental_health_wellbeing",
+        "pattern": "What are the signs of good mental health?",
+        "response": "Good mental health includes feeling in control of your emotions, having a positive outlook, and managing stress effectively."
+    },
+    {
+        "tag": "mental_health_wellbeing",
+        "pattern": "How can I relax after a stressful day?",
+        "response": "Relax after a stressful day with deep breathing, meditation, or a hobby you enjoy."
+    },
+    {
+        "tag": "mental_health_wellbeing",
+        "pattern": "What is mindfulness?",
+        "response": "Mindfulness is being present in the moment and fully aware of your thoughts and feelings without judgment."
+    },
+    {
+        "tag": "mental_health_wellbeing",
+        "pattern": "How does exercise help mental health?",
+        "response": "Exercise releases endorphins, which are natural mood lifters, and helps reduce stress and anxiety."
+    },
+    {
+        "tag": "mental_health_anxiety",
+        "pattern": "What are the symptoms of anxiety?",
+        "response": "Symptoms of anxiety include excessive worry, restlessness, fatigue, and difficulty concentrating."
+    },
+    {
+        "tag": "mental_health_anxiety",
+        "pattern": "How can I manage anxiety?",
+        "response": "Manage anxiety with techniques like deep breathing, meditation, therapy, or physical activity."
+    },
+    {
+        "tag": "mental_health_anxiety",
+        "pattern": "What triggers anxiety?",
+        "response": "Anxiety triggers can include stress, traumatic experiences, or even caffeine intake."
+    },
+    {
+        "tag": "mental_health_anxiety",
+        "pattern": "How does deep breathing help anxiety?",
+        "response": "Deep breathing helps calm your nervous system and reduces feelings of anxiety."
+    },
+    {
+        "tag": "mental_health_anxiety",
+        "pattern": "What is an anxiety attack?",
+        "response": "An anxiety attack is an intense episode of fear or worry that may cause sweating, rapid heartbeat, or dizziness."
+    },
+    {
+        "tag": "mental_health_depression",
+        "pattern": "What are the symptoms of depression?",
+        "response": "Symptoms of depression include persistent sadness, lack of interest, fatigue, and changes in sleep or appetite."
+    },
+    {
+        "tag": "mental_health_depression",
+        "pattern": "How can I help someone with depression?",
+        "response": "Help someone with depression by listening, offering support, and encouraging them to seek professional help."
+    },
+    {
+        "tag": "mental_health_depression",
+        "pattern": "What causes depression?",
+        "response": "Depression can be caused by genetics, life events, or imbalances in brain chemicals."
+    },
+    {
+        "tag": "mental_health_depression",
+        "pattern": "How is depression treated?",
+        "response": "Depression is treated with therapy, medication, or a combination of both."
+    },
+    {
+        "tag": "mental_health_depression",
+        "pattern": "Can lifestyle changes improve depression?",
+        "response": "Yes, lifestyle changes like regular exercise, healthy eating, and good sleep can improve depression."
+    },
+    {
+        "tag": "mental_health_stress",
+        "pattern": "How can I reduce stress?",
+        "response": "Reduce stress with activities like yoga, spending time with loved ones, or practicing mindfulness."
+    },
+    {
+        "tag": "mental_health_stress",
+        "pattern": "What are common causes of stress?",
+        "response": "Common causes of stress include work pressure, financial worries, or relationship issues."
+    },
+    {
+        "tag": "mental_health_stress",
+        "pattern": "How does stress affect the body?",
+        "response": "Stress can lead to headaches, fatigue, digestive issues, and increased blood pressure."
+    },
+    {
+        "tag": "mental_health_stress",
+        "pattern": "What are the signs of burnout?",
+        "response": "Signs of burnout include feeling exhausted, cynical, or less effective at work."
+    },
+    {
+        "tag": "mental_health_stress",
+        "pattern": "How can I balance work and personal life?",
+        "response": "Balance work and personal life by setting boundaries, prioritizing tasks, and making time for relaxation."
+    },
+    {
+        "tag": "mental_health_therapy",
+        "pattern": "What is counseling?",
+        "response": "Counseling is a process where a trained professional helps you work through emotional or mental challenges."
+    },
+    {
+        "tag": "mental_health_therapy",
+        "pattern": "How can therapy help me?",
+        "response": "Therapy can help by providing strategies to cope with stress, improve relationships, and understand yourself better."
+    },
+    {
+        "tag": "mental_health_therapy",
+        "pattern": "What is CBT?",
+        "response": "CBT, or Cognitive Behavioral Therapy, focuses on changing negative thought patterns to improve behavior and emotions."
+    },
+    {
+        "tag": "mental_health_therapy",
+        "pattern": "When should I seek therapy?",
+        "response": "Seek therapy if you're feeling overwhelmed, unable to manage daily tasks, or need someone to talk to."
+    },
+    {
+        "tag": "mental_health_therapy",
+        "pattern": "How do I find a good therapist?",
+        "response": "Find a good therapist by checking their credentials, asking for referrals, or looking for online reviews."
+    },
+    {
+        "tag": "mental_health_sleep",
+        "pattern": "How can I improve my sleep?",
+        "response": "Improve sleep by maintaining a consistent bedtime routine, avoiding screens before bed, and creating a relaxing environment."
+    },
+    {
+        "tag": "mental_health_sleep",
+        "pattern": "What causes insomnia?",
+        "response": "Insomnia can be caused by stress, poor sleep habits, or underlying health conditions."
+    },
+    {
+        "tag": "mental_health_sleep",
+        "pattern": "What is sleep hygiene?",
+        "response": "Sleep hygiene refers to habits that improve the quality of your sleep, like a regular sleep schedule and a comfortable bed."
+    },
+    {
+        "tag": "mental_health_sleep",
+        "pattern": "How does sleep affect mental health?",
+        "response": "Good sleep is essential for mental health as it improves mood, focus, and stress management."
+    },
+    {
+        "tag": "mental_health_sleep",
+        "pattern": "What are relaxation techniques for better sleep?",
+        "response": "Relaxation techniques like deep breathing, progressive muscle relaxation, or meditation can help you sleep better."
+    },
+    {
+        "tag": "mental_health_selfesteem",
+        "pattern": "How can I build self-confidence?",
+        "response": "Build self-confidence by setting small goals, celebrating achievements, and focusing on your strengths."
+    },
+    {
+        "tag": "mental_health_selfesteem",
+        "pattern": "What are the signs of low self-esteem?",
+        "response": "Signs of low self-esteem include negative self-talk, fear of failure, and avoiding challenges."
+    },
+    {
+        "tag": "mental_health_selfesteem",
+        "pattern": "How does social media affect self-esteem?",
+        "response": "Social media can affect self-esteem negatively by promoting unrealistic standards, but mindful use can help."
+    },
+    {
+        "tag": "mental_health_selfesteem",
+        "pattern": "How can I overcome self-doubt?",
+        "response": "Overcome self-doubt by challenging negative thoughts, seeking feedback, and practicing self-compassion."
+    },
+    {
+        "tag": "mental_health_selfesteem",
+        "pattern": "What are affirmations?",
+        "response": "Affirmations are positive statements you tell yourself to boost your confidence and mindset."
+    },
+    {
+        "tag": "cancer_consultation",
+        "pattern": "What are the symptoms of cancer?",
+        "response": "Cancer symptoms vary but may include unexplained weight loss, persistent fatigue, or lumps. Please consult a doctor for an accurate diagnosis."
+    },
+    {
+        "tag": "cancer_consultation",
+        "pattern": "How do I know if I have cancer?",
+        "response": "If you suspect cancer, it's important to see a specialist immediately. Early detection can make a big difference."
+    },
+    {
+        "tag": "cancer_consultation",
+        "pattern": "Can you tell me about cancer?",
+        "response": "Cancer is complex, and only a medical professional can provide the right tests and treatments. Please visit a doctor."
+    },
+    {
+        "tag": "cancer_consultation",
+        "pattern": "What should I do if I suspect cancer?",
+        "response": "For concerns about cancer, consult an oncologist as soon as possible. They can guide you with the necessary tests."
+    },
+    {
+        "tag": "cancer_consultation",
+        "pattern": "What are the early signs of cancer?",
+        "response": "I recommend reaching out to a healthcare provider if you're worried about cancer. It's always better to check early."
+    },
+    {
+        "tag": "pneumonia_consultation",
+        "pattern": "I think I have pneumonia",
+        "response": "Pneumonia symptoms include fever, cough, and difficulty breathing. Please see a doctor immediately for proper care."
+    },
+    {
+        "tag": "pneumonia_consultation",
+        "pattern": "What are the symptoms of pneumonia?",
+        "response": "Pneumonia can be serious. It's crucial to consult a doctor for diagnosis and treatment."
+    },
+    {
+        "tag": "pneumonia_consultation",
+        "pattern": "How do I know if I have pneumonia?",
+        "response": "If you suspect pneumonia, don't wait. Visit a healthcare provider to prevent complications."
+    },
+    {
+        "tag": "pneumonia_consultation",
+        "pattern": "What should I do for pneumonia?",
+        "response": "Yes, pneumonia can be severe if untreated. A doctor can provide the right antibiotics or other treatments."
+    },
+    {
+        "tag": "pneumonia_consultation",
+        "pattern": "Can pneumonia be serious?",
+        "response": "It's important to seek medical attention for pneumonia symptoms. Don't hesitate to visit a doctor."
+    },
+    {
+        "tag": "diabetes_consultation",
+        "pattern": "What are the symptoms of diabetes?",
+        "response": "Diabetes symptoms include frequent urination, excessive thirst, and fatigue. Please consult a doctor for testing."
+    },
+    {
+        "tag": "diabetes_consultation",
+        "pattern": "How do I know if I have diabetes?",
+        "response": "For concerns about diabetes, visit an endocrinologist or primary care doctor."
+    },
+    {
+        "tag": "diabetes_consultation",
+        "pattern": "What should I do for high blood sugar?",
+        "response": "Managing blood sugar levels is important. A doctor can guide you on proper medication and lifestyle changes."
+    },
+    {
+        "tag": "diabetes_consultation",
+        "pattern": "Can you tell me about diabetes?",
+        "response": "If you're experiencing symptoms of diabetes, it's crucial to get your blood sugar tested by a professional."
+    },
+    {
+        "tag": "diabetes_consultation",
+        "pattern": "Why am I feeling thirsty all the time?",
+        "response": "Diabetes can be managed effectively with the right care. Please consult a healthcare provider for guidance."
+    },
+    {
+        "tag": "heart_disease_consultation",
+        "pattern": "What are the symptoms of a heart attack?",
+        "response": "Heart attack symptoms include chest pain, shortness of breath, and nausea. Seek immediate medical attention."
+    },
+    {
+        "tag": "heart_disease_consultation",
+        "pattern": "How do I know if I have heart disease?",
+        "response": "If you suspect heart disease, consult a cardiologist as soon as possible."
+    },
+    {
+        "tag": "heart_disease_consultation",
+        "pattern": "Can you tell me about heart disease?",
+        "response": "Heart-related symptoms can be serious. A doctor can provide the right tests and treatments."
+    },
+    {
+        "tag": "heart_disease_consultation",
+        "pattern": "What should I do for chest pain?",
+        "response": "For chest pain, visit the emergency room or consult a doctor immediately. It could save your life."
+    },
+    {
+        "tag": "heart_disease_consultation",
+        "pattern": "Why is my heart beating so fast?",
+        "response": "Rapid heartbeats might need medical evaluation. Please consult a healthcare provider."
+    },
+    {
+        "tag": "stroke_consultation",
+        "pattern": "What are the symptoms of a stroke?",
+        "response": "Stroke symptoms include sudden numbness, confusion, and difficulty speaking. Call emergency services immediately."
+    },
+    {
+        "tag": "stroke_consultation",
+        "pattern": "How do I know if someone is having a stroke?",
+        "response": "If you suspect a stroke, act fast and get medical help. Every second counts."
+    },
+    {
+        "tag": "stroke_consultation",
+        "pattern": "What should I do if I think I had a stroke?",
+        "response": "Stroke prevention includes a healthy lifestyle and regular checkups. Consult your doctor for personalized advice."
+    },
+    {
+        "tag": "stroke_consultation",
+        "pattern": "Can you tell me about stroke prevention?",
+        "response": "Numbness or weakness on one side of the body could be a stroke warning. Please visit a doctor immediately."
+    },
+    {
+        "tag": "stroke_consultation",
+        "pattern": "Why is my face feeling numb?",
+        "response": "Time is critical during a stroke. Seek emergency care if you experience symptoms."
+    },
+    {
+        "tag": "tuberculosis_consultation",
+        "pattern": "What are the symptoms of tuberculosis?",
+        "response": "Tuberculosis symptoms include a persistent cough, weight loss, and night sweats. Please consult a doctor immediately."
+    },
+    {
+        "tag": "tuberculosis_consultation",
+        "pattern": "How do I know if I have TB?",
+        "response": "If you suspect TB, visit a healthcare provider for proper testing and treatment."
+    },
+    {
+        "tag": "tuberculosis_consultation",
+        "pattern": "Can you tell me about tuberculosis?",
+        "response": "Tuberculosis is treatable with the right medications. A doctor can guide you on the next steps."
+    },
+    {
+        "tag": "tuberculosis_consultation",
+        "pattern": "What should I do if I suspect TB?",
+        "response": "Coughing up blood is serious and requires immediate medical attention. Please consult a doctor."
+    },
+    {
+        "tag": "tuberculosis_consultation",
+        "pattern": "Why am I coughing up blood?",
+        "response": "TB can be managed effectively with early diagnosis. Don't hesitate to seek medical help."
+    },
+    {
+        "tag": "kidney_disease_consultation",
+        "pattern": "What are the symptoms of kidney failure?",
+        "response": "Kidney failure symptoms include swelling, fatigue, and changes in urination. Please consult a doctor immediately."
+    },
+    {
+        "tag": "kidney_disease_consultation",
+        "pattern": "How do I know if I have kidney disease?",
+        "response": "For concerns about kidney health, visit a nephrologist or healthcare provider."
+    },
+    {
+        "tag": "kidney_disease_consultation",
+        "pattern": "Can you tell me about kidney disease?",
+        "response": "Kidney disease can be serious if untreated. A doctor can guide you on proper care."
+    },
+    {
+        "tag": "kidney_disease_consultation",
+        "pattern": "What should I do for kidney pain?",
+        "response": "If you're experiencing kidney pain, it's best to get evaluated by a doctor."
+    },
+    {
+        "tag": "kidney_disease_consultation",
+        "pattern": "Why is my urine foamy?",
+        "response": "Foamy urine could indicate kidney issues. Please consult a healthcare professional."
+    },
+    {
+        "tag": "liver_disease_consultation",
+        "pattern": "What are the symptoms of liver disease?",
+        "response": "Liver disease symptoms include jaundice, abdominal pain, and fatigue. Please consult a doctor."
+    },
+    {
+        "tag": "liver_disease_consultation",
+        "pattern": "How do I know if I have liver problems?",
+        "response": "Yellowing of the skin or eyes could indicate liver problems. Seek medical attention."
+    },
+    {
+        "tag": "liver_disease_consultation",
+        "pattern": "Can you tell me about liver disease?",
+        "response": "For liver concerns, visit a hepatologist or healthcare provider immediately."
+    },
+    {
+        "tag": "liver_disease_consultation",
+        "pattern": "Why is my skin yellow?",
+        "response": "Liver pain or discomfort should be evaluated by a doctor. Please don't delay."
+    },
+    {
+        "tag": "liver_disease_consultation",
+        "pattern": "What should I do for liver pain?",
+        "response": "Liver health is vital. A medical professional can provide the right diagnosis and treatment."
+    },
+    {
+        "tag": "severe_infections_consultation",
+        "pattern": "What are the symptoms of sepsis?",
+        "response": "Sepsis symptoms include fever, chills, rapid breathing, and confusion. Seek emergency care immediately."
+    },
+    {
+        "tag": "severe_infections_consultation",
+        "pattern": "How do I know if I have a severe infection?",
+        "response": "Severe infections can escalate quickly. Please visit a doctor as soon as possible."
+    },
+    {
+        "tag": "severe_infections_consultation",
+        "pattern": "Can you tell me about blood infections?",
+        "response": "If you suspect a blood infection, consult a healthcare provider immediately for testing and treatment."
+    },
+    {
+        "tag": "severe_infections_consultation",
+        "pattern": "Why am I feeling so cold and feverish?",
+        "response": "Feeling cold and feverish can be signs of a severe infection. Don't hesitate to see a doctor."
+    },
+    {
+        "tag": "severe_infections_consultation",
+        "pattern": "What should I do for severe infection symptoms?",
+        "response": "Your symptoms might need urgent medical attention. Please seek professional care immediately."
+    }
+]
